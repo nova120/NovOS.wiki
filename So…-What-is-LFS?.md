@@ -1,0 +1,1 @@
+LFS stands for “Linux From Scratch” and is what might be the base for NovOS. I am also thinking about basing it off of Debian (Kinda like Ubuntu).
