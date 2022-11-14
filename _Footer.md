@@ -1,0 +1,1 @@
+**Some people think Linux is a OS. Rather, Linux Distro’s are their own OSes.**
